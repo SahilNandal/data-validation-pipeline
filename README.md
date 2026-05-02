@@ -156,7 +156,7 @@ pytest -q
 ```
 
 ## PostgreSQL Loading
-
+> Note: PostgreSQL loading support is implemented through `database.py` and `docker-compose.yml`. Local Docker execution may require administrator access on Windows.
 Start PostgreSQL with Docker Compose:
 
 ```bash
