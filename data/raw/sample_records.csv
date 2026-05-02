@@ -1,0 +1,11 @@
+record_id,user_id,event_type,amount,status,created_at,email,source_system
+1,U001,purchase,49.99,completed,2025-01-10T10:15:00,user1@example.com,web
+2,U002,refund,-10.00,completed,2025-01-11T11:20:00,user2@example.com,mobile
+3,U003,purchase,25.50,pending,2025-01-12T12:30:00,user3@example.com,web
+4,U004,signup,0.00,completed,2025-01-13T09:45:00,user4@example.com,partner
+5,U005,purchase,,failed,2025-01-14T14:10:00,user5@example.com,web
+6,U006,purchase,75.00,unknown,2025-01-15T15:25:00,user6@example.com,mobile
+7,U007,refund,12.00,completed,not-a-date,user7@example.com,web
+8,U008,purchase,90.00,completed,2025-01-17T17:00:00,invalid-email,partner
+8,U009,purchase,100.00,completed,2025-01-18T18:30:00,user9@example.com,web
+,U010,purchase,35.00,pending,2025-01-19T19:45:00,user10@example.com,mobile

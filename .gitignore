@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/clean/*.csv
+data/reports/*.csv
+data/reports/*.json
+!data/clean/.gitkeep
+!data/reports/.gitkeep
